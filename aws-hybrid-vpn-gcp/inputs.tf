@@ -8,6 +8,7 @@ variable "aws_vpc_id" {
   type        = string
 }
 
+# tflint-ignore: terraform_unused_declarations # public input, still passed by callers of this module
 variable "aws_subnet_ids" {
   description = "AWS subnets to connect the VPN to"
   type        = list(string)
@@ -23,6 +24,7 @@ variable "gcp_network_id" {
   type        = string
 }
 
+# tflint-ignore: terraform_unused_declarations # public input, still passed by callers of this module
 variable "gcp_subnetwork_name" {
   description = "GCP subnet to connect the VPN to"
   type        = string
