@@ -5,7 +5,11 @@ HA IPsec managed cloud VPN between AWS and GCP with automatic route propagation 
 <!-- BEGIN_TF_DOCS -->
 ## Requirements
 
-No requirements.
+| Name | Version |
+|------|---------|
+| <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.0 |
+| <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 6.0 |
+| <a name="requirement_google"></a> [google](#requirement\_google) | >= 8.0 |
 
 ## Providers
 
